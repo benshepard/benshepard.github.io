@@ -128,3 +128,15 @@
  .scroll-cover-media,.scroll-cover-content{transform:none!important;opacity:1!important;will-change:auto}
  .scroll-cover-video{display:none!important}
 }
+
+
+/* Rates page: tighten the hand-off from scrolling cover to first content card. */
+.scroll-cover.rates-scroll-cover{height:calc(clamp(440px,74svh,750px) + 55px)}
+.section.rates-content{padding-top:28px}
+@media(max-width:720px){
+ .scroll-cover.rates-scroll-cover{height:calc(clamp(420px,70svh,620px) + 38px)}
+ .section.rates-content{padding-top:24px}
+}
+@media(prefers-reduced-motion:reduce){
+ .scroll-cover.rates-scroll-cover{height:auto}
+}
