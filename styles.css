@@ -140,3 +140,15 @@
 @media(prefers-reduced-motion:reduce){
  .scroll-cover.rates-scroll-cover{height:auto}
 }
+
+
+/* All pages: keep the photographic cover's reveal, but close the gap before content. */
+.scroll-cover{height:calc(clamp(440px,74svh,750px) + 55px)}
+.scroll-cover + .section{padding-top:28px}
+@media(max-width:720px){
+  .scroll-cover{height:calc(clamp(420px,70svh,620px) + 38px)}
+  .scroll-cover + .section{padding-top:24px}
+}
+@media(prefers-reduced-motion:reduce){
+  .scroll-cover{height:auto}
+}
