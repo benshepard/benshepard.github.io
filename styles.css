@@ -157,7 +157,7 @@
 .rates-scroll-cover .scroll-cover-stage{background:#17252b}
 .rates-scroll-cover .scroll-cover-video{opacity:0;transition:opacity .35s ease}
 .rates-scroll-cover.video-playing .scroll-cover-video{opacity:1}
-.rates-video-play{position:absolute;z-index:4;top:50%;left:50%;transform:translate(-50%,-50%);border:1px solid rgba(255,255,255,.75);border-radius:999px;background:rgba(9,22,29,.75);color:#fff;padding:15px 24px;font:600 14px Manrope,sans-serif;cursor:pointer;white-space:nowrap}
+.rates-video-play{position:absolute;z-index:4;top:50%;left:50%;transform:translate(-50%,-50%);border:1px solid rgba(255,255,255,.75);border-radius:999px;background:rgba(9,22,29,.75);color:#fff;padding:15px 24px;font:600 14px Manrope,sans-serif;cursor:pointer;white-space:nowrap;pointer-events:auto}
 .rates-video-play[hidden]{display:none!important}
 .rates-video-play:hover{background:rgba(9,22,29,.95)}
 @media(prefers-reduced-motion:reduce){.rates-scroll-cover .scroll-cover-video,.rates-video-play{display:none!important}}
