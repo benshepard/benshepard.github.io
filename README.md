@@ -8,7 +8,7 @@ This static site runs on GitHub Pages without a build step. Run `python3 -m http
 - `about.html` contains the instructor biography.
 - `instruction.html` lists training options and resources. Keep the tailwheel-transition anchor in sync with the homepage link.
 - `rates.html` contains pricing, policies and the inline script for the background video.
-- `contact.html` submits inquiries to Web3Forms. The public access key identifies the form. Manage the recipient in the Web3Forms dashboard and keep the fallback email address in sync. The email field sets Reply-To so replies go to the visitor.
+- `contact.html` submits inquiries to Web3Forms. The public access key identifies the form. Manage the recipient in the Web3Forms dashboard. The email field sets Reply-To so replies go to the visitor.
 
 Shared styles live in `styles.css`. The mobile menu and scrolling cover effects use `site.js`. When changing either file, update its version query string across all five pages so returning visitors get the latest changes.
 
