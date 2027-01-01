@@ -1,41 +1,17 @@
-# Ben Shepard | Flight Instruction
+# Ben Shepard Flight Instruction
 
-A custom, lightweight seven-page professional aviation website. Original design, text, and illustrated hero graphic. No website-builder subscription or build step required.
+This static site runs on GitHub Pages without a build step. Run `python3 -m http.server 8000` in the repository root and open http://localhost:8000/ to preview it locally.
 
-## Preview locally
+## Editing the site
 
-Open `index.html` in a browser. For a local web server, run `python -m http.server 8000` in this directory and visit `http://localhost:8000`.
+- `index.html` contains the homepage and social sharing metadata for benshepard.com.
+- `about.html` contains the instructor biography.
+- `instruction.html` lists training options and resources. Keep the tailwheel-transition anchor in sync with the homepage link.
+- `rates.html` contains pricing, policies and the inline script for the background video.
+- `contact.html` posts inquiries directly to FormSubmit. The recipient is in the form action. Confirm activation with FormSubmit when changing the recipient and verify delivery in the destination inbox.
 
-## Publish to GitHub Pages
+Shared styles live in `styles.css`. The mobile menu and scrolling cover effects use `site.js`. When changing either file, update its version query string across all five pages so returning visitors get the latest changes.
 
-1. Create a **public** GitHub repository (for example `benshepard-site`).
-2. Upload all files in this folder to the **root** of the repository, including the `assets` folder.
-3. In repository **Settings > Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, and save.
-4. Test the `https://YOUR-USERNAME.github.io/benshepard-site/` URL.
-5. In **Settings > Pages > Custom domain**, enter `benshepard.com`.
-6. At your domain registrar, configure GitHub Pages DNS according to its current documentation: https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site . Also configure `www` if desired.
-7. Verify domain ownership as recommended by GitHub and enable **Enforce HTTPS** when available.
+## Checks before publishing
 
-## MUST DO before public launch
-
-- Confirm FAA instructor privileges and training authorizations. The CFI qualification is not claimed in the live text as a verified current fact.
-- Confirm service region, airports, aircraft access, insurance arrangements, affiliations, and biography.
-- Set actual rates and cancellation/payment policies in `rates.html`.
-- **Contact form is deliberately not connected**. It will not send inquiries until configured. The current form uses a disabled mailto preparation flow with a placeholder email in `assets/site.js`. Replace it with your real email for mailto mode, or preferably connect a service like Formspree and update the form action/JS accordingly. Test a real submission before launch.
-- Replace the original vector aircraft illustration with your own licensed aviation photography if desired.
-- Review all regulatory and resource links against current FAA publications.
-- Add privacy information appropriate to any form service and analytics used.
-
-## Site pages
-
-- `index.html` Home
-- `about.html` About
-- `instruction.html` Instruction
-- `resources.html` Searchable resources and lesson references
-- `faq.html` FAQ
-- `rates.html` Rates & Policies
-- `contact.html` Contact
-
-## Editing
-
-Colors, fonts, layout: `assets/styles.css`. Search/filter and contact behavior: `assets/site.js`. Copy: edit individual HTML pages. No React or npm dependency is required.
+Check the header and footer links on desktop and mobile. Follow the homepage tailwheel link and confirm the heading clears the sticky header. With autoplay blocked, check that the Rates video starts when you select Play video. Verify that the contact form rejects incomplete entries. A valid submission sends a real inquiry.
